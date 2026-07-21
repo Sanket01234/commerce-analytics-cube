@@ -194,9 +194,3 @@ commerce-analytics-cube/
 |-- pyproject.toml
 `-- README.md
 ```
-
-## Resume-ready summary
-
-- Designed a DuckDB star schema with a 4,722-row sales fact, flattened conformed dimensions, a continuous calendar and a dated 939-row inventory snapshot fact.
-- Implemented recursive BUC, vectorized cubing and SQLite-backed bounded-memory aggregation; validated identical 100-cell outputs against exhaustive groupby tests.
-- Benchmarked 20 runs on 100,000 rows using median/IQR reporting; the safe vectorized path achieved a 1.37x median speedup while preserving exact results.
