@@ -1,0 +1,25 @@
+{
+  "engines": {
+    "in_memory_buc": {
+      "iqr_seconds": 0.021255675001157215,
+      "median_seconds": 0.1754801499992027,
+      "q1_seconds": 0.16690092499993625,
+      "q3_seconds": 0.18815660000109347,
+      "runs": 20
+    },
+    "vectorized_cube": {
+      "iqr_seconds": 0.014256199997362273,
+      "median_seconds": 0.12821874999826832,
+      "q1_seconds": 0.1222989250018145,
+      "q3_seconds": 0.13655512499917677,
+      "runs": 20
+    }
+  },
+  "input_rows": 100000,
+  "median_speedup_standard_over_vectorized": 1.368599756288161,
+  "min_support_count": 100,
+  "outputs_identical": true,
+  "result_cells": 100,
+  "runs_per_engine": 20,
+  "warmups_per_engine": 2
+}

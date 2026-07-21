@@ -1,0 +1,18 @@
+{
+  "Budget": {
+    "lower_33_percentile": 16912.9287,
+    "upper_66_percentile": 33070.662000000004
+  },
+  "Clicks": {
+    "lower_33_percentile": 1627.0,
+    "upper_66_percentile": 3269.0
+  },
+  "ROI": {
+    "lower_33_percentile": 2.0,
+    "upper_66_percentile": 3.48
+  },
+  "Revenue_Generated": {
+    "lower_33_percentile": 32773.6149,
+    "upper_66_percentile": 65991.295
+  }
+}

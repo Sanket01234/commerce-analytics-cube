@@ -1,0 +1,72 @@
+{
+  "benchmark": {
+    "engines": {
+      "in_memory_buc": {
+        "iqr_seconds": 0.021255675001157215,
+        "median_seconds": 0.1754801499992027,
+        "q1_seconds": 0.16690092499993625,
+        "q3_seconds": 0.18815660000109347,
+        "runs": 20
+      },
+      "vectorized_cube": {
+        "iqr_seconds": 0.014256199997362273,
+        "median_seconds": 0.12821874999826832,
+        "q1_seconds": 0.1222989250018145,
+        "q3_seconds": 0.13655512499917677,
+        "runs": 20
+      }
+    },
+    "input_rows": 100000,
+    "median_speedup_standard_over_vectorized": 1.368599756288161,
+    "min_support_count": 100,
+    "outputs_identical": true,
+    "result_cells": 100,
+    "runs_per_engine": 20,
+    "warmups_per_engine": 2
+  },
+  "cube": {
+    "all_engines_identical": true,
+    "external": {
+      "result_cells": 100,
+      "source_rows": 10000
+    },
+    "result_cells": 100,
+    "source_rows": 10000
+  },
+  "profiles": {
+    "profiles": 18,
+    "thresholds": {
+      "Budget": {
+        "lower_33_percentile": 16912.9287,
+        "upper_66_percentile": 33070.662000000004
+      },
+      "Clicks": {
+        "lower_33_percentile": 1627.0,
+        "upper_66_percentile": 3269.0
+      },
+      "ROI": {
+        "lower_33_percentile": 2.0,
+        "upper_66_percentile": 3.48
+      },
+      "Revenue_Generated": {
+        "lower_33_percentile": 32773.6149,
+        "upper_66_percentile": 65991.295
+      }
+    }
+  },
+  "warehouse": {
+    "database": "outputs/commerce_warehouse.duckdb",
+    "missing_calendar_days": 0,
+    "net_sales": 7689116.5576,
+    "row_counts": {
+      "dim_customer": 1445,
+      "dim_date": 1093,
+      "dim_product": 321,
+      "dim_staff": 10,
+      "dim_store": 3,
+      "fact_inventory_snapshot": 939,
+      "fact_sales": 4722
+    },
+    "snapshot_date": "2018-12-28"
+  }
+}
